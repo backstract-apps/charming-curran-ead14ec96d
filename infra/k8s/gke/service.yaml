@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: charming-curran-ead14ec96d-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: charming-curran-ead14ec96d
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: NodePort
